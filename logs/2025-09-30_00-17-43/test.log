@@ -1,0 +1,50 @@
+Sep 30, 2025 12:17:43 AM utils.LoggerUtil log
+INFO: Log folder created: logs\2025-09-30_00-17-43
+Sep 30, 2025 12:17:43 AM utils.LoggerUtil log
+INFO: test setup started
+Sep 30, 2025 12:17:43 AM utils.LoggerUtil log
+INFO: Starting ADB log capture
+Sep 30, 2025 12:17:43 AM utils.LoggerUtil log
+INFO: ADB log capture started
+Sep 30, 2025 12:17:43 AM utils.LoggerUtil log
+INFO: Emulator already booted, reusing existing emulator
+Sep 30, 2025 12:17:44 AM utils.LoggerUtil log
+INFO: No existing node processes to kill or error in killing: Cannot invoke "String.trim()" because "pidStr" is null
+Sep 30, 2025 12:17:44 AM utils.LoggerUtil log
+INFO: Starting Appium Server----
+Sep 30, 2025 12:17:44 AM utils.LoggerUtil log
+INFO: Appium server started with relaxed-caps plugin
+Sep 30, 2025 12:17:52 AM utils.LoggerUtil log
+INFO: Appium server is ready
+Sep 30, 2025 12:17:52 AM utils.LoggerUtil log
+INFO: Emulator booted and ready for automation
+Sep 30, 2025 12:17:52 AM utils.LoggerUtil log
+INFO: Test setup completed
+Sep 30, 2025 12:17:52 AM utils.LoggerUtil log
+INFO: Creating driver
+Sep 30, 2025 12:18:02 AM utils.LoggerUtil log
+INFO: Driver created
+Sep 30, 2025 12:18:02 AM utils.LoggerUtil log
+INFO: Opening Chrome
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Chrome opened
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Verifying Chrome is opened
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Chrome is opened successfully
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Teardown Started
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Stopping Appium server----
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Appium Server Stopped
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Stopping ADB log capture
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: ADB log capture stopped
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Chrome application closed
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Teardown Stoped
+Sep 30, 2025 12:18:14 AM utils.LoggerUtil log
+INFO: Cucumber reports copied to log folder

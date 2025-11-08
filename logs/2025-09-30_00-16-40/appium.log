@@ -1,0 +1,223 @@
+2025-09-29 18:46:45:690 [Appium] Attempting to load plugin relaxed-caps...
+2025-09-29 18:46:45:696 [Appium] Requiring plugin at C:\Users\RC\.appium\node_modules\@appium\relaxed-caps-plugin\index.js
+2025-09-29 18:46:45:763 [Appium] RelaxedCapsPlugin has been successfully loaded in 0.070s
+2025-09-29 18:46:46:059 [Appium] Welcome to Appium v2.12.1
+2025-09-29 18:46:46:064 [Appium] Non-default server args:
+2025-09-29 18:46:46:065 [Appium] {
+  usePlugins: [
+    'relaxed-caps'
+  ]
+}
+2025-09-29 18:46:46:067 [Appium] The autodetected Appium home path: C:\Users\RC\.appium
+2025-09-29 18:46:46:071 [Appium] Attempting to load driver uiautomator2...
+2025-09-29 18:46:46:073 [Appium] Attempting to load driver windows...
+2025-09-29 18:46:46:077 [Appium] Requiring driver at C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver\build\index.js
+2025-09-29 18:46:46:079 [Appium] Requiring driver at C:\Users\RC\.appium\node_modules\appium-windows-driver\build\index.js
+2025-09-29 18:46:49:094 [Appium] AndroidUiautomator2Driver has been successfully loaded in 3.022s
+2025-09-29 18:46:49:362 [Appium] WindowsDriver has been successfully loaded in 3.287s
+2025-09-29 18:46:49:421 [Appium] Appium REST http interface listener started on http://0.0.0.0:4723
+2025-09-29 18:46:49:428 [Appium] You can provide the following URL in your client code to connect to this server:
+	http://127.0.0.1:4723/ (only accessible from the same host)
+2025-09-29 18:46:49:429 [Appium] Available drivers:
+2025-09-29 18:46:49:429 [Appium]   - uiautomator2@3.5.0 (automationName 'UiAutomator2')
+2025-09-29 18:46:49:430 [Appium]   - windows@3.1.3 (automationName 'Windows')
+2025-09-29 18:46:49:433 [Appium] Available plugins:
+2025-09-29 18:46:49:434 [Appium]   - relaxed-caps@1.0.6 (ACTIVE)
+2025-09-29 18:46:49:801 [HTTP] --> GET /status {}
+2025-09-29 18:46:49:805 [AppiumDriver@a62c] Calling AppiumDriver.getStatus() with args: []
+2025-09-29 18:46:49:811 [AppiumDriver@a62c] Responding to client with driver.getStatus() result: {"ready":true,"message":"The server is ready to accept new connections","build":{"version":"2.12.1"}}
+2025-09-29 18:46:49:828 [HTTP] <-- GET /status 200 21 ms - 111 
+2025-09-29 18:46:51:063 [HTTP] Request idempotency key: 886e0e23-6ec4-41b9-8517-f8885a75e5b7
+2025-09-29 18:46:51:107 [HTTP] --> POST /session {"capabilities":{"firstMatch":[{"appium:automationName":"UiAutomator2","appium:deviceName":"emulator-5554","platformName":"ANDROID"}]}}
+2025-09-29 18:46:51:111 [AppiumDriver@a62c] Calling AppiumDriver.createSession() with args: [null,null,{"firstMatch":[{"appium:automationName":"UiAutomator2","appium:deviceName":"emulator-5554","platformName":"ANDROID"}]}]
+2025-09-29 18:46:51:119 [AppiumDriver@a62c] Plugins which can handle cmd 'createSession': relaxed-caps
+2025-09-29 18:46:51:123 [AppiumDriver@a62c] Plugin relaxed-caps is now handling cmd 'createSession'
+2025-09-29 18:46:51:140 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'ANDROID'
+2025-09-29 18:46:51:141 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2025-09-29 18:46:51:148 [Appium] Will require it at C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver
+2025-09-29 18:46:51:154 [Appium] Requiring driver at C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver\build\index.js
+2025-09-29 18:46:51:158 [AppiumDriver@a62c] Appium v2.12.1 creating new AndroidUiautomator2Driver (v3.5.0) session
+2025-09-29 18:46:51:159 [AppiumDriver@a62c] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2025-09-29 18:46:51:161 [AppiumDriver@a62c] Appium's BaseDriver version is 9.12.1
+2025-09-29 18:46:51:167 [AppiumDriver@a62c] AndroidUiautomator2Driver's BaseDriver version is 9.12.1
+2025-09-29 18:46:51:185 [38;5;-121m[AndroidUiautomator2Driver@c52d] 
+2025-09-29 18:46:51:189 [38;5;-121m[AndroidUiautomator2Driver@c52d] Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "ANDROID",
+    "appium:automationName": "UiAutomator2",
+    "appium:deviceName": "emulator-5554"
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+2025-09-29 18:46:51:207 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Session created with session id: 4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb
+2025-09-29 18:46:51:233 [4e9a3ddf][ADB] Found 1 'build-tools' folders under 'D:\Android' (newest first):
+2025-09-29 18:46:51:239 [4e9a3ddf][ADB]     D:\Android\build-tools\33.0.0
+2025-09-29 18:46:51:243 [4e9a3ddf][ADB] Using 'adb.exe' from 'D:\Android\platform-tools\adb.exe'
+2025-09-29 18:46:51:244 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 start-server'
+2025-09-29 18:46:51:361 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Retrieving device list
+2025-09-29 18:46:51:365 [4e9a3ddf][ADB] Trying to find connected Android devices
+2025-09-29 18:46:51:367 [4e9a3ddf][ADB] Getting connected devices
+2025-09-29 18:46:51:454 [4e9a3ddf][ADB] Connected devices: [{"udid":"emulator-5554","state":"device"}]
+2025-09-29 18:46:51:456 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Using device: emulator-5554
+2025-09-29 18:46:51:462 [4e9a3ddf][ADB] Using 'adb.exe' from 'D:\Android\platform-tools\adb.exe'
+2025-09-29 18:46:51:467 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 start-server'
+2025-09-29 18:46:51:557 [4e9a3ddf][ADB] Setting device id to emulator-5554
+2025-09-29 18:46:51:562 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+2025-09-29 18:46:51:567 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell getprop ro.build.version.sdk'
+2025-09-29 18:46:51:700 [4e9a3ddf][ADB] Current device property 'ro.build.version.sdk': 33
+2025-09-29 18:46:51:703 [4e9a3ddf][ADB] Getting device platform version
+2025-09-29 18:46:51:708 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell getprop ro.build.version.release'
+2025-09-29 18:46:51:868 [4e9a3ddf][ADB] Current device property 'ro.build.version.release': 13
+2025-09-29 18:46:51:870 [4e9a3ddf][ADB] Device API level: 33
+2025-09-29 18:46:51:875 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Relaxing hidden api policy
+2025-09-29 18:46:51:876 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell 'settings put global hidden_api_policy_pre_p_apps 1;settings put global hidden_api_policy_p_apps 1;settings put global hidden_api_policy 1''
+2025-09-29 18:46:51:920 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] No app sent in, not parsing package/activity
+2025-09-29 18:46:51:923 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 wait-for-device'
+2025-09-29 18:46:52:036 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell echo ping'
+2025-09-29 18:46:52:150 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Pushing settings apk to the device...
+2025-09-29 18:46:52:153 [4e9a3ddf][ADB] Getting package info for 'io.appium.settings'
+2025-09-29 18:46:52:157 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys package io.appium.settings'
+2025-09-29 18:46:52:516 [4e9a3ddf][ADB] The version name of the installed 'io.appium.settings' is greater or equal to the application version name ('5.8.1' >= '5.8.1')
+2025-09-29 18:46:52:517 [4e9a3ddf][ADB] There is no need to install/upgrade 'C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk'
+2025-09-29 18:46:52:520 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+2025-09-29 18:46:52:672 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] io.appium.settings is already running. There is no need to reset its permissions.
+2025-09-29 18:46:52:675 [4e9a3ddf][Logcat] Starting logs capture with command: D:\\Android\\platform-tools\\adb.exe -P 5037 -s emulator-5554 logcat -v threadtime
+2025-09-29 18:46:52:837 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Forwarding UiAutomator2 Server port 6790 to local port 8200
+2025-09-29 18:46:52:841 [4e9a3ddf][ADB] Forwarding system: 8200 to device: 6790
+2025-09-29 18:46:52:845 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 forward tcp:8200 tcp:6790'
+2025-09-29 18:46:52:945 [4e9a3ddf][ADB] Getting package info for 'io.appium.uiautomator2.server'
+2025-09-29 18:46:52:950 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys package io.appium.uiautomator2.server'
+2025-09-29 18:46:52:993 [4e9a3ddf][ADB] Getting install status for io.appium.uiautomator2.server.test
+2025-09-29 18:46:52:998 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] No app capability. Assuming it is already on the device
+2025-09-29 18:46:52:999 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell cmd package list packages'
+2025-09-29 18:46:53:195 [4e9a3ddf][ADB] 'io.appium.uiautomator2.server.test' is installed
+2025-09-29 18:46:54:074 [4e9a3ddf][ADB] The version name of the installed 'io.appium.uiautomator2.server' is greater or equal to the application version name ('7.0.7' >= '7.0.7')
+2025-09-29 18:46:54:079 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Server packages status: [{"installState":"sameVersionInstalled","appPath":"C:\\Users\\RC\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-v7.0.7.apk","appId":"io.appium.uiautomator2.server"},{"installState":"sameVersionInstalled","appPath":"C:\\Users\\RC\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-debug-androidTest.apk","appId":"io.appium.uiautomator2.server.test"}]
+2025-09-29 18:46:54:084 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Server packages are not going to be (re)installed
+2025-09-29 18:46:54:085 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Waiting up to 30000ms for services to be available
+2025-09-29 18:46:54:087 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell pm list instrumentation'
+2025-09-29 18:46:54:215 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Instrumentation target 'io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner' is available
+2025-09-29 18:46:54:220 [4e9a3ddf][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2025-09-29 18:46:54:222 [4e9a3ddf][ADB] Got the following command chunks to execute: [["dumpsys","deviceidle","whitelist","+io.appium.settings",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server.test",";"]]
+2025-09-29 18:46:54:223 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys deviceidle whitelist +io.appium.settings ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server.test ;'
+2025-09-29 18:46:54:438 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Performing shallow cleanup of automation leftovers
+2025-09-29 18:46:54:608 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] No obsolete sessions have been detected (socket hang up)
+2025-09-29 18:46:54:615 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am force-stop io.appium.uiautomator2.server.test'
+2025-09-29 18:46:54:827 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Starting UIAutomator2 server 7.0.7
+2025-09-29 18:46:54:831 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Using UIAutomator2 server from 'C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v7.0.7.apk' and test from 'C:\Users\RC\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+2025-09-29 18:46:54:835 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Waiting up to 30000ms for UiAutomator2 to be online...
+2025-09-29 18:46:54:836 [4e9a3ddf][ADB] Creating ADB subprocess with args: ["-P","5037","-s","emulator-5554","shell","am","instrument","-w","-e","disableAnalytics","true","io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner"]
+2025-09-29 18:46:54:889 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:46:54:897 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:46:55:028 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:46:56:033 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:46:56:037 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:46:56:055 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:46:57:058 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:46:57:062 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:46:57:074 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:46:58:078 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:46:58:081 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:46:58:100 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:46:59:102 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:46:59:105 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:46:59:124 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:47:00:128 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:47:00:131 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:47:00:149 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:47:01:154 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:47:01:158 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:47:01:174 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:47:01:377 [4e9a3ddf][Instrumentation] io.appium.uiautomator2.server.test.AppiumUiAutomator2Server:
+2025-09-29 18:47:02:178 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:47:02:184 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:47:02:214 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:47:03:217 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:47:03:221 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:47:03:235 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] socket hang up
+2025-09-29 18:47:04:240 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/status' to command name 'getStatus'
+2025-09-29 18:47:04:245 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+2025-09-29 18:47:04:781 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"None","value":{"message":"UiAutomator2 Server is ready to accept commands","ready":true}}
+2025-09-29 18:47:04:784 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] The initialization of the instrumentation process took 9950ms
+2025-09-29 18:47:04:790 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/session' to command name 'createSession'
+2025-09-29 18:47:04:791 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [POST /session] to [POST http://127.0.0.1:8200/session] with body: {"capabilities":{"firstMatch":[{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554","platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554"},"deviceUDID":"emulator-5554"}],"alwaysMatch":{}}}
+2025-09-29 18:47:04:882 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"capabilities":{"firstMatch":[{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554","platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554"},"deviceUDID":"emulator-5554"}],"alwaysMatch":{}},"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d"}}
+2025-09-29 18:47:04:890 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Determined the downstream protocol as 'W3C'
+2025-09-29 18:47:04:955 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /appium/device/pixel_ratio] to [GET http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/appium/device/pixel_ratio] with no body
+2025-09-29 18:47:04:962 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/appium/device/system_bars' to command name 'getSystemBars'
+2025-09-29 18:47:04:963 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /appium/device/system_bars] to [GET http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/appium/device/system_bars] with no body
+2025-09-29 18:47:04:968 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/window/current/size' to command name 'getWindowSize'
+2025-09-29 18:47:04:973 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /window/current/size] to [GET http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/window/current/size] with no body
+2025-09-29 18:47:04:992 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /appium/device/info] to [GET http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/appium/device/info] with no body
+2025-09-29 18:47:04:995 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys window'
+2025-09-29 18:47:05:055 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys power'
+2025-09-29 18:47:05:123 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":1}
+2025-09-29 18:47:05:135 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"statusBar":24}}
+2025-09-29 18:47:05:159 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"height":640,"width":320}}
+2025-09-29 18:47:05:210 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"androidId":"e4e0f91960ad90d2","apiVersion":"33","bluetooth":{"state":"OFF"},"brand":"google","carrierName":"T-Mobile","displayDensity":160,"locale":"en_US","manufacturer":"Google","model":"sdk_gphone64_x86_64","networks":[{"capabilities":{"SSID":null,"linkDownBandwidthKbps":30000,"linkUpstreamBandwidthKbps":12000,"networkCapabilities":"NET_CAPABILITY_NOT_METERED,NET_CAPABILITY_INTERNET,NET_CAPABILITY_NOT_RESTRICTED,NET_CAPABILITY_TRUSTED,NET_CAPABILITY_NOT_VPN,NET_CAPABILITY_NOT_ROAMING,NET_CAPABILITY_FOREGROUND,NET_CAPABILITY_NOT_CONGESTED,NET_CAPABILITY_NOT_SUSPENDED","signalStrength":-50,"transportTypes":"TRANSPORT_WIFI"},"detailedState":"CONNECTED","extraInfo":"","isAvailable":true,"isConnected":true,"isFailover":false,"isRoaming":false,"state":"CONNECTED","subtype":-1,"subtypeName":"","type":1,"typeName":"WIFI"},{"capabilities":{"SSID":null,"linkDownBandwidthKbps":30000,"linkUpstreamBandwidthKbps":15000,"networkCapabilities":"NET_CAPABILITY...
+2025-09-29 18:47:05:314 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Screen already unlocked, doing nothing
+2025-09-29 18:47:05:316 [4e9a3ddf][AppiumDriver@a62c] New AndroidUiautomator2Driver session created successfully, session 4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb added to master session list
+2025-09-29 18:47:05:322 [4e9a3ddf][AppiumDriver@a62c] Command 'createSession' was *not* handled by the following behaviours or plugins, even though they were registered to handle it: ["default"]. The command *was* handled by these: ["relaxed-caps"].
+2025-09-29 18:47:05:323 [4e9a3ddf][AppiumDriver@a62c] Promoting 1 sessionless plugins to be attached to session ID 4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb
+2025-09-29 18:47:05:324 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Cached the protocol value 'W3C' for the new session 4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb
+2025-09-29 18:47:05:329 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Responding to client with driver.createSession() result: {"capabilities":{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554","platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","automationName":"UiAutomator2","deviceName":"emulator-5554"},"deviceUDID":"emulator-5554","pixelRatio":"1","statBarHeight":24,"viewportRect":{"left":0,"top":24,"width":320,"height":616},"deviceApiLevel":33,"platformVersion":"13","deviceManufacturer":"Google","deviceModel":"sdk_gphone64_x86_64","deviceScreenSize":"320x640","deviceScreenDensity":160}}
+2025-09-29 18:47:05:332 [4e9a3ddf][HTTP] <-- POST /session 200 14224 ms - 746 
+2025-09-29 18:47:05:521 [4e9a3ddf][HTTP] --> POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element {"using":"xpath","value":"//android.widget.TextView[@content-desc='Chrome']"}
+2025-09-29 18:47:05:528 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Calling AppiumDriver.findElement() with args: ["xpath","//android.widget.TextView[@content-desc='Chrome']","4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb"]
+2025-09-29 18:47:05:530 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+2025-09-29 18:47:05:533 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Waiting up to 0 ms for condition
+2025-09-29 18:47:05:538 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/element' to command name 'findElement'
+2025-09-29 18:47:05:540 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [POST /element] to [POST http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/element] with body: {"strategy":"xpath","selector":"//android.widget.TextView[@content-desc='Chrome']","context":"","multiple":false}
+2025-09-29 18:47:06:818 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"ELEMENT":"00000000-0000-0009-ffff-ffff00000051","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0009-ffff-ffff00000051"}}
+2025-09-29 18:47:06:821 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0009-ffff-ffff00000051","ELEMENT":"00000000-0000-0009-ffff-ffff00000051"}
+2025-09-29 18:47:06:825 [4e9a3ddf][HTTP] <-- POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element 200 1302 ms - 137 
+2025-09-29 18:47:06:838 [4e9a3ddf][HTTP] --> POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element/00000000-0000-0009-ffff-ffff00000051/click {"id":"00000000-0000-0009-ffff-ffff00000051"}
+2025-09-29 18:47:06:843 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Calling AppiumDriver.click() with args: ["00000000-0000-0009-ffff-ffff00000051","4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb"]
+2025-09-29 18:47:06:846 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/element/00000000-0000-0009-ffff-ffff00000051/click' to command name 'click'
+2025-09-29 18:47:06:849 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [POST /element/00000000-0000-0009-ffff-ffff00000051/click] to [POST http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/element/00000000-0000-0009-ffff-ffff00000051/click] with body: {"element":"00000000-0000-0009-ffff-ffff00000051"}
+2025-09-29 18:47:06:955 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":null}
+2025-09-29 18:47:06:958 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Responding to client with driver.click() result: null
+2025-09-29 18:47:06:964 [4e9a3ddf][HTTP] <-- POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element/00000000-0000-0009-ffff-ffff00000051/click 200 122 ms - 14 
+2025-09-29 18:47:17:002 [4e9a3ddf][HTTP] --> POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element {"using":"id","value":"com.android.chrome:id/search_box_text"}
+2025-09-29 18:47:17:014 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Calling AppiumDriver.findElement() with args: ["id","com.android.chrome:id/search_box_text","4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb"]
+2025-09-29 18:47:17:018 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+2025-09-29 18:47:17:025 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Waiting up to 0 ms for condition
+2025-09-29 18:47:17:061 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/element' to command name 'findElement'
+2025-09-29 18:47:17:070 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [POST /element] to [POST http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/element] with body: {"strategy":"id","selector":"com.android.chrome:id/search_box_text","context":"","multiple":false}
+2025-09-29 18:47:17:168 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":{"ELEMENT":"00000000-0000-0012-ffff-ffff0000007d","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0012-ffff-ffff0000007d"}}
+2025-09-29 18:47:17:172 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0012-ffff-ffff0000007d","ELEMENT":"00000000-0000-0012-ffff-ffff0000007d"}
+2025-09-29 18:47:17:182 [4e9a3ddf][HTTP] <-- POST /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element 200 174 ms - 137 
+2025-09-29 18:47:17:187 [4e9a3ddf][HTTP] --> GET /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element/00000000-0000-0012-ffff-ffff0000007d/displayed {}
+2025-09-29 18:47:17:194 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Calling AppiumDriver.elementDisplayed() with args: ["00000000-0000-0012-ffff-ffff0000007d","4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb"]
+2025-09-29 18:47:17:203 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/element/00000000-0000-0012-ffff-ffff0000007d/attribute/displayed' to command name 'getAttribute'
+2025-09-29 18:47:17:206 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [GET /element/00000000-0000-0012-ffff-ffff0000007d/attribute/displayed] to [GET http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d/element/00000000-0000-0012-ffff-ffff0000007d/attribute/displayed] with no body
+2025-09-29 18:47:17:234 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":"true"}
+2025-09-29 18:47:17:237 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Responding to client with driver.elementDisplayed() result: true
+2025-09-29 18:47:17:245 [4e9a3ddf][HTTP] <-- GET /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb/element/00000000-0000-0012-ffff-ffff0000007d/displayed 200 54 ms - 14 
+2025-09-29 18:47:17:256 [4e9a3ddf][HTTP] --> DELETE /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb {}
+2025-09-29 18:47:17:260 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Calling AppiumDriver.deleteSession() with args: ["4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb"]
+2025-09-29 18:47:17:264 [4e9a3ddf][AppiumDriver@a62c] Event 'quitSessionRequested' logged at 1759171637260 (00:17:17 GMT+0530 (India Standard Time))
+2025-09-29 18:47:17:269 [4e9a3ddf][AppiumDriver@a62c] Removing session 4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb from our master session list
+2025-09-29 18:47:17:271 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Deleting UiAutomator2 session
+2025-09-29 18:47:17:278 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Deleting UiAutomator2 server session
+2025-09-29 18:47:17:279 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Matched '/' to command name 'deleteSession'
+2025-09-29 18:47:17:281 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Proxying [DELETE /] to [DELETE http://127.0.0.1:8200/session/ee7931ea-beaf-4c68-b029-cfe354a32b7d] with no body
+2025-09-29 18:47:17:303 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Got response with status 200: {"sessionId":"ee7931ea-beaf-4c68-b029-cfe354a32b7d","value":null}
+2025-09-29 18:47:17:310 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings/.recorder.RecorderService'
+2025-09-29 18:47:17:366 [4e9a3ddf][Logcat] Stopping logcat capture
+2025-09-29 18:47:17:378 [4e9a3ddf][ADB] Removing forwarded port socket connection: 8200 
+2025-09-29 18:47:17:381 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 forward --remove tcp:8200'
+2025-09-29 18:47:17:472 [4e9a3ddf][38;5;-121m[AndroidUiautomator2Driver@c52d] Restoring hidden api policy to the device default configuration
+2025-09-29 18:47:17:476 [4e9a3ddf][ADB] Running 'D:\Android\platform-tools\adb.exe -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy''
+2025-09-29 18:47:17:678 [4e9a3ddf][Instrumentation] .
+2025-09-29 18:47:17:712 [4e9a3ddf][Instrumentation] Time: 16.323
+
+OK (1 test)
+2025-09-29 18:47:17:715 [4e9a3ddf][AppiumDriver@a62c] Event 'quitSessionFinished' logged at 1759171637714 (00:17:17 GMT+0530 (India Standard Time))
+2025-09-29 18:47:17:717 [4e9a3ddf][AppiumDriver@a62c] Received response: null
+2025-09-29 18:47:17:721 [4e9a3ddf][AppiumDriver@a62c] But deleting session, so not returning
+2025-09-29 18:47:17:722 [4e9a3ddf][AppiumDriver@a62c] Responding to client with driver.deleteSession() result: null
+2025-09-29 18:47:17:732 [4e9a3ddf][HTTP] <-- DELETE /session/4e9a3ddf-c8bf-4b2e-ac7a-5ddf52f600fb 200 469 ms - 14 
+2025-09-29 18:47:17:786 [4e9a3ddf][Instrumentation] The process has exited with code 0

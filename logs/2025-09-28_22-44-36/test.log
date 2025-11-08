@@ -1,0 +1,50 @@
+Sep 28, 2025 10:44:36 PM utils.LoggerUtil log
+INFO: Log folder created: logs\2025-09-28_22-44-36
+Sep 28, 2025 10:44:36 PM utils.LoggerUtil log
+INFO: test setup started
+Sep 28, 2025 10:44:36 PM utils.LoggerUtil log
+INFO: Starting ADB log capture
+Sep 28, 2025 10:44:36 PM utils.LoggerUtil log
+INFO: ADB log capture started
+Sep 28, 2025 10:44:37 PM utils.LoggerUtil log
+INFO: Starting Android Emulator -----
+Sep 28, 2025 10:44:37 PM utils.LoggerUtil log
+INFO: Emulator process started, waiting for boot----
+Sep 28, 2025 10:45:37 PM utils.LoggerUtil log
+INFO: Starting Appium Server----
+Sep 28, 2025 10:45:37 PM utils.LoggerUtil log
+INFO: Appium server started with relaxed-caps plugin
+Sep 28, 2025 10:45:55 PM utils.LoggerUtil log
+INFO: Appium server is ready
+Sep 28, 2025 10:45:55 PM utils.LoggerUtil log
+INFO: Emulator booted and ready for automation
+Sep 28, 2025 10:45:55 PM utils.LoggerUtil log
+INFO: Test setup completed
+Sep 28, 2025 10:45:55 PM utils.LoggerUtil log
+INFO: Creating driver
+Sep 28, 2025 10:46:15 PM utils.LoggerUtil log
+INFO: Driver created
+Sep 28, 2025 10:46:15 PM utils.LoggerUtil log
+INFO: Opening Chrome
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Chrome opened
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Verifying Chrome is opened
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Chrome is opened successfully
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Teardown Started
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Stopping Appium server----
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Appium Server Stopped
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Stopping ADB log capture
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: ADB log capture stopped
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Chrome application closed
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Teardown Stoped
+Sep 28, 2025 10:46:27 PM utils.LoggerUtil log
+INFO: Error copying reports: target\cucumber-reports -> logs\2025-09-28_22-44-36\cucumber-reports

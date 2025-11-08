@@ -1,0 +1,50 @@
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Log folder created: logs\2025-09-28_23-48-41
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: test setup started
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Starting ADB log capture
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: ADB log capture started
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Emulator already booted, reusing existing emulator
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Killed existing node processes
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Starting Appium Server----
+Sep 28, 2025 11:48:41 PM utils.LoggerUtil log
+INFO: Appium server started with relaxed-caps plugin
+Sep 28, 2025 11:48:50 PM utils.LoggerUtil log
+INFO: Appium server is ready
+Sep 28, 2025 11:48:50 PM utils.LoggerUtil log
+INFO: Emulator booted and ready for automation
+Sep 28, 2025 11:48:50 PM utils.LoggerUtil log
+INFO: Test setup completed
+Sep 28, 2025 11:48:50 PM utils.LoggerUtil log
+INFO: Creating driver
+Sep 28, 2025 11:49:00 PM utils.LoggerUtil log
+INFO: Driver created
+Sep 28, 2025 11:49:00 PM utils.LoggerUtil log
+INFO: Opening Chrome
+Sep 28, 2025 11:49:11 PM utils.LoggerUtil log
+INFO: Chrome opened
+Sep 28, 2025 11:49:11 PM utils.LoggerUtil log
+INFO: Verifying Chrome is opened
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Chrome is opened successfully
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Teardown Started
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Stopping Appium server----
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Appium Server Stopped
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Stopping ADB log capture
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: ADB log capture stopped
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Chrome application closed
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Teardown Stoped
+Sep 28, 2025 11:49:12 PM utils.LoggerUtil log
+INFO: Cucumber reports copied to log folder
